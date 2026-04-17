@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>ミニ桃鉄 - Claude Momotetsu</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>ミニ桃鉄</h1>
+    <div id="status-bar">
+      <span id="year-month">1年目 4月</span>
+      <span id="turn-indicator">-</span>
+      <span id="target-indicator">目的地: -</span>
+    </div>
+  </header>
+
+  <main>
+    <section id="board-area">
+      <canvas id="board" width="900" height="720"></canvas>
+      <div id="board-overlay"></div>
+    </section>
+
+    <aside id="side-panel">
+      <div id="players-info"></div>
+
+      <div id="action-panel">
+        <button id="roll-btn" class="primary">サイコロを振る</button>
+        <div id="direction-choice" class="hidden"></div>
+        <div id="city-menu" class="hidden"></div>
+        <div id="event-message" class="hidden"></div>
+      </div>
+
+      <div id="log-panel">
+        <h3>ログ</h3>
+        <ul id="log-list"></ul>
+      </div>
+    </aside>
+  </main>
+
+  <div id="modal" class="hidden">
+    <div class="modal-inner">
+      <h2 id="modal-title"></h2>
+      <div id="modal-body"></div>
+      <div id="modal-actions"></div>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/game.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
